@@ -1,3 +1,5 @@
+**THIS PAGE IS UNDER CONSTRUCTION, TO BE COMPLETED ALONG WITH THE RELEASE OF AUTOWIDGET 2.0**
+
 ## How to Use
 ---
 AutoWidget is intended to work with any path in Kodi. To add a path to an AutoWidget group, open the context menu on the item, and choose "Add to AutoWidget Group". Depending on the type of the item you're adding, a handful of different options are available. After choosing the type of path you want to add the item as, you can then choose (or make a new) a group to add it to.

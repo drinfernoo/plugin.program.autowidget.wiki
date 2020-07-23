@@ -3,12 +3,12 @@ First off, if you don't know what "ListItem Properties" means, this section is l
 For the downloads, see below:
 ---
 
-Windows (64bit)
-Android ARM (32bit)
-Android ARM (64bit)
-Android x86
-iOS (32bit)
-iOS (64bit)
-OSX (64bit)
+* [Windows (64bit)](https://github.com/drinfernoo/plugin.program.autowidget/raw/master/packages/KodiSetup-20200702-2e45ed33-PR18130-Leia-x64.exe)
+* [Android ARM (32bit)](https://github.com/drinfernoo/plugin.program.autowidget/raw/master/packages/kodi-20200703-5498e56f-PR18130-merge-armeabi-v7a.apk)
+* [Android ARM (64bit)](https://github.com/drinfernoo/plugin.program.autowidget/raw/master/packages/kodi-20200703-5498e56f-PR18130-merge-arm64-v8a.apk)
+* [Android x86](https://github.com/drinfernoo/plugin.program.autowidget/raw/master/packages/kodi-20200703-5498e56f-PR18130-merge-x86.apk)
+* [iOS (32bit)](https://github.com/drinfernoo/plugin.program.autowidget/raw/master/packages/kodi-20200703-5498e56f-PR18130-merge-ios.deb)
+* [iOS (64bit)](https://github.com/drinfernoo/plugin.program.autowidget/raw/master/packages/kodi-20200703-5498e56f-PR18130-merge-ios64.deb)
+* [OSX (64bit)](https://github.com/drinfernoo/plugin.program.autowidget/raw/master/packages/kodi-20200703-5498e56f-PR18130-merge-x86_64.dmg)
 
 Unfortunately, these are the only binaries I'm currently able to compile myself or have compiled.

@@ -3,3 +3,12 @@ First off, if you don't know what "ListItem Properties" means, this section is l
 For the downloads, see below:
 ---
 
+Windows (64bit)
+Android ARM (32bit)
+Android ARM (64bit)
+Android x86
+iOS (32bit)
+iOS (64bit)
+OSX (64bit)
+
+Unfortunately, these are the only binaries I'm currently able to compile myself or have compiled.

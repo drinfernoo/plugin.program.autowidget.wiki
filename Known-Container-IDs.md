@@ -1,5 +1,6 @@
-## Aeon Nox SiLVO
+# Aeon Nox SiLVO
 
+###  Home Screen Widgets
 |    -   | Section |     -     |     -     |
 |:------:|:-------:|:---------:|:---------:|
 | Widget |    -    |     1     |     2     |
@@ -9,8 +10,12 @@
 |    -   |    n    | 8011[n+1] | 8021[n+1] |
 
 
-## Arctic Zephyr 2
+# Arctic Zephyr 2
 
+## Basic
+### Background Widget: 5600
+
+## Vertical/Horizontal Menu | Multiple Widgets
 |    -   | Section |     -     |     -     |     -     |      -      |
 |:------:|:-------:|:---------:|:---------:|:---------:|:-----------:|
 | Widget |    -    |     1     |     2     |     3     |      m      |
@@ -19,4 +24,5 @@
 |    -   |    3    |   43101   |   43102   |   43103   |   4310[m]   |
 |    -   |    n    | [n+1]3101 | [n+1]3102 | [n+1]3103 | [n+1]310[m] |
 
-Globl Widget: 993100
+### Submenu Hub Widget: 5610
+### Global Widget: 993100

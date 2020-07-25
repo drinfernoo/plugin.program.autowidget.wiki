@@ -10,7 +10,7 @@
 |    -   |    n    | 8011[n+1] | 8021[n+1] |
 
 
-# Arctic Zephyr 2
+# Arctic Horizon
 
 ## Basic
 ### Background Widget: 5600
@@ -24,8 +24,23 @@
 |    -   |    3    |   43101   |   43102   |   43103   |   4310[m]   |
 |    -   |    n    | [n+1]3101 | [n+1]3102 | [n+1]3103 | [n+1]310[m] |
 
-### Submenu Hub Widget: 5610
-### Global Widget: 993100
+
+# Arctic Zephyr 2
+
+## Basic
+### Background Widget: 5600
+
+## Vertical/Horizontal Menu | Multiple Widgets
+|    -   | Section |     -     |     -     |     -     |      -      |
+|:------:|:-------:|:---------:|:---------:|:---------:|:-----------:|
+| Widget |    -    |     1     |     2     |     3     |      m      |
+|    -   |    1    |   30201   |   30301   |   30401   |  30[m+1]01  |
+|    -   |    2    |   30202   |   30302   |   30402   |  30[m+1]02  |
+|    -   |    3    |   30203   |   30303   |   30403   |  30[m+1]03  |
+|    -   |    n    |  3020[n]  |  3030[n]  |  3040[n]  | 30[m+1]0[n] |
+
+### Submenu/Showcase Hub Widget: 5610
+### Fullscreen Widget: 3001
 
 
 # Aura

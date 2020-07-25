@@ -1,7 +1,7 @@
 # Aeon Nox SiLVO
 
 ###  Home Screen Widgets
-|    -   | Section |     -     |     -     |
+|    -   | Section |     -     ID     -     |
 |:------:|:-------:|:---------:|:---------:|
 | Widget |    -    |     1     |     2     |
 |    -   |    1    |   80112   |   80212   |

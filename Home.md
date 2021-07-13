@@ -1,4 +1,4 @@
-Welcome to the plugin.program.autowidget wiki!
+Welcome to the AutoWidget wiki!
 
 For more details on how to use AutoWidget, see [[How to Use AutoWidget]].
 

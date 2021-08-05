@@ -22,14 +22,14 @@ This setting has three options: `Never`, `Always`, or `Not on Merged Widgets`. B
 * Path 1 - Item 2
 * Path 1 - Item 3
 * Path 1 - Item ...
-* Path 1 - Next Page
+* **Path 1 - Next Page**
 * Path 2 - Item 1
 * Path 2 - Item 2
 * Path 2 - Item 3
 * Path 2 - Item ...
-* Path 2 - Next Page
+* **Path 2 - Next Page**
 
-The only time this will differ is if the widget is sorted by another method besides the default (like random, for example), wherein the "Next Page" items will be sorted to the end of the widget, in order respective of their order in the group they are defined in:
+The only time this will differ is if the widget is sorted by another method besides the default (like random, for example), wherein the "Next Page" items will be sorted to the end of the widget, in order respective of their order in the group they are defined in, like:
 
 * Path 1 - Item 1
 * Path 1 - Item 2
@@ -39,8 +39,8 @@ The only time this will differ is if the widget is sorted by another method besi
 * Path 2 - Item 2
 * Path 2 - Item 3
 * Path 2 - Item ...
-* Path 1 - Next Page
-* Path 2 - Next Page
+* **Path 1 - Next Page**
+* **Path 2 - Next Page**
 
 Changing this to `Never` effectively disables the feature entirely, by never showing the "Next Page" items.
 

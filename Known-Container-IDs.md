@@ -98,7 +98,7 @@
 
 # Eminence v2
 
-### Home Screen/Hub Widgets: 9001
+### Home Screen/Submenu Widgets: 9001
 
 # Xonfluence
 

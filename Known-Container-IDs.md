@@ -96,6 +96,10 @@
 |   3    |   202    |
 |   n    | 20[n+1]  |
 
+# Eminence v2
+
+### Home Screen/Hub Widgets: 9001
+
 # Xonfluence
 
 ## Home Screen Widgets
